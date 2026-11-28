@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes, Essays &amp; Reflections — Claire (Lã Uyển Nhi)</title>
+    <meta
+      name="description"
+      content="Notes, essays, and quiet reflections on cognitive AI, echo chambers, AI-resilient education, and human-centered software by Claire (Lã Uyển Nhi)."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23141312'/></svg>"
+    />
+    <link rel="stylesheet" href="./styles/tokens-and-base.css" />
+    <link rel="stylesheet" href="./styles/sections.css" />
+    <link rel="stylesheet" href="./styles/subpages.css" />
+  </head>
+  <body
+    class="subpage-body dock-visible"
+    data-nav-dark="false"
+    data-dock-dark="false"
+    data-ribbon-dark="false"
+  >
+    <!-- FIXED CHROME 1: RIGHT-EDGE W. NOMINEE RIBBON -->
+    <a
+      id="w-ribbon"
+      href="index.html#research"
+      class="w-ribbon"
+      aria-label="AI Arena 2026 National Champion and Peer-Reviewed Research"
+    >
+      <span class="w-ribbon__mark">W.</span>
+      <span class="w-ribbon__label">Nominee</span>
+    </a>
+
+    <!-- FIXED CHROME 2: BOTTOM-CENTER 6-LINK MENU DOCK -->
+    <nav id="menu-dock" class="menu-dock" aria-label="Floating Site Menu">
+      <div id="menu-drawer" class="menu-drawer">
+        <ul class="menu-drawer__list">
+          <li class="menu-drawer__item">
+            <a href="index.html#home" class="menu-drawer__link">HOME</a>
+          </li>
+          <li class="menu-drawer__item">
+            <a href="projects.html" class="menu-drawer__link">PROJECTS</a>
+          </li>
+          <li class="menu-drawer__item">
+            <a href="blog.html" class="menu-drawer__link is-active" aria-current="page">BLOG</a>
+          </li>
+          <li class="menu-drawer__item">
+            <a href="index.html#research" class="menu-drawer__link">RESEARCH</a>
+          </li>
+          <li class="menu-drawer__item">
+            <button type="button" class="menu-drawer__link" data-open-resume>RESUMÉ</button>
+          </li>
+          <li class="menu-drawer__item">
+            <a href="index.html#contact" class="menu-drawer__link">CONTACT ME</a>
+          </li>
+        </ul>
+      </div>
+      <button
+        id="menu-toggle"
+        type="button"
+        class="menu-toggle-btn"
+        aria-expanded="false"
+        aria-controls="menu-drawer"
+      >
+        MENU
+      </button>
+    </nav>
+
+    <!-- UPPER MONOGRAPH READING SURFACE -->
+    <main id="main-content" class="main-surface">
+      <!-- TOP GLOBAL BAR -->
+      <header class="subpage-top-bar">
+        <a href="index.html#home" class="subpage-brand" aria-label="Return to Claire Lã Uyển Nhi Home">
+          <span class="subpage-brand__eyebrow">EX LIBRIS · NOTEBOOK</span>
+          <span class="subpage-brand__name">
+            <span>CLAIRE</span>
+            <span aria-hidden="true">·</span>
+            <span class="subpage-brand__vn">Lã Uyển Nhi</span>
+          </span>
+        </a>
+
+        <nav class="subpage-top-nav" aria-label="Primary Navigation">
+          <a href="index.html#home" class="subpage-top-nav__link link-run">HOME</a>
+          <a href="projects.html" class="subpage-top-nav__link link-run">PROJECTS</a>
+          <a href="blog.html" class="subpage-top-nav__link link-run is-active" aria-current="page">BLOG</a>
+          <a href="index.html#research" class="subpage-top-nav__link link-run">RESEARCH</a>
+          <button type="button" class="subpage-top-nav__link link-run" data-open-resume>RESUMÉ</button>
+          <a href="index.html#contact" class="subpage-top-nav__link link-run">CONTACT ME</a>
+        </nav>
+      </header>
+
+      <!-- LITERARY READING ROOM MASTHEAD -->
+      <section class="subpage-masthead" aria-labelledby="blog-page-heading">
+        <div id="masthead-sprig-right" class="subpage-masthead__sprig branch-sway-right" aria-hidden="true"></div>
+        <div id="masthead-sprig-left" class="subpage-masthead__sprig subpage-masthead__sprig--left branch-sway" aria-hidden="true"></div>
+
+        <div class="container-editorial subpage-masthead__inner">
+          <p class="masthead-kicker">EX LIBRIS · PERSONAL JOURNAL &amp; FIELD NOTES</p>
+          <h1 id="blog-page-heading" class="masthead-title">
+            Notes, essays &amp; <em>reflections.</em>
+          </h1>
+          <p class="masthead-lead">
+            Quiet dispatches from the intersection of cognitive-AI research, classroom inquiry, and product craft — written slowly from Hanoi.
+          </p>
+          <div class="masthead-colophon">
+            <span>BY CLAIRE (LÃ UYỂN NHI)</span>
+            <span class="masthead-colophon__dot" aria-hidden="true">✦</span>
+            <span>COGNITIVE AI · PEDAGOGY · SYSTEMS</span>
+            <span class="masthead-colophon__dot" aria-hidden="true">✦</span>
+            <span id="masthead-post-count">02 PUBLISHED ESSAYS</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="container-editorial">
+        <!-- OWNER-ONLY AUTHOR STUDIO BAR (STRICTLY HIDDEN FOR PUBLIC VISITORS) -->
+        <div id="author-studio-bar" class="author-studio-bar author-only" role="region" aria-label="Author Studio Controls">
+          <div class="author-studio-bar__status">
+            <span class="author-studio-dot" aria-hidden="true"></span>
+            <span>AUTHOR STUDIO UNLOCKED — CLAIRE</span>
+          </div>
+          <div class="author-studio-actions">
+            <button id="btn-new-essay" type="button" class="studio-btn studio-btn--primary">
+              + New Essay
+            </button>
+            <button id="btn-edit-current" type="button" class="studio-btn">
+              Edit Current Essay
+            </button>
+            <button id="btn-delete-current" type="button" class="studio-btn studio-btn--danger">
+              Delete Current
+            </button>
+            <button id="btn-author-logout" type="button" class="studio-btn">
+              Sign Out
+            </button>
+          </div>
+        </div>
+
+        <!-- OWNER-ONLY RICH MONOGRAPH EDITOR PANEL (HIDDEN UNLESS AUTHOR OPENS EDITOR) -->
+        <section
+          id="author-editor-panel"
+          class="author-editor-panel author-only author-only--block is-collapsed"
+          aria-labelledby="editor-heading"
+        >
+          <div class="editor-panel-head">
+            <h2 id="editor-heading" class="editor-panel-title">Compose Monograph Essay</h2>
+            <button id="btn-close-editor" type="button" class="modal-btn">Cancel ✕</button>
+          </div>
+
+          <form id="essay-editor-form" novalidate>
+            <input id="editor-post-id" type="hidden" value="" />
+
+            <div class="editor-grid">
+              <div>
+                <div class="editor-field">
+                  <label for="editor-title" class="editor-label">Essay Title *</label>
+                  <input
+                    id="editor-title"
+                    type="text"
+                    class="editor-input"
+                    placeholder="e.g., On Slow Thinking in Fast Interfaces"
+                    required
+                  />
+                </div>
+
+                <div class="editor-field">
+                  <label for="editor-subtitle" class="editor-label">Subtitle / Standfirst</label>
+                  <input
+                    id="editor-subtitle"
+                    type="text"
+                    class="editor-input"
+                    placeholder="A brief italic reflection introducing the essay..."
+                  />
+                </div>
+
+                <div class="editor-field-row">
+                  <div class="editor-field">
+                    <label for="editor-category" class="editor-label">Rubric / Category</label>
+                    <input
+                      id="editor-category"
+                      type="text"
+                      class="editor-input"
+                      placeholder="Cognitive AI & Pedagogy"
+                    />
+                  </div>
+                  <div class="editor-field">
+                    <label for="editor-tags" class="editor-label">Tags (comma-separated)</label>
+                    <input
+                      id="editor-tags"
+                      type="text"
+                      class="editor-input"
+                      placeholder="Research, Human-Centered AI, Notes"
+                    />
+                  </div>
+                </div>
+
+                <div class="editor-field">
+                  <label for="editor-cover-url" class="editor-label">Cover Plate / Image</label>
+                  <div class="upload-inline-row">
+                    <input
+                      id="editor-cover-url"
+                      type="text"
+                      class="editor-input"
+                      style="flex: 1; min-width: 180px;"
+                      placeholder="./assets/uploads/... or paste image URL"
+                    />
+                    <label class="upload-trigger-label" for="cover-file-input">
+                      <span>Upload Cover ↑</span>
+                    </label>
+                    <input
+                      id="cover-file-input"
+                      type="file"
+                      accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml"
+                      class="sr-only"
+                    />
+                  </div>
+                </div>
+
+                <div class="editor-field">
+                  <label for="editor-cover-caption" class="editor-label">Cover Figure Caption</label>
+                  <input
+                    id="editor-cover-caption"
+                    type="text"
+                    class="editor-input"
+                    placeholder="Fig. 1 — Archival caption beneath the cover illustration..."
+                  />
+                </div>
+
+                <div class="editor-field">
+                  <label for="editor-content" class="editor-label">Essay Manuscript (Markdown + Inline Images)</label>
+                  <div class="editor-toolbar" role="toolbar" aria-label="Formatting tools">
+                    <button type="button" class="toolbar-chip" data-md-insert="h2">H2 Heading</button>
+                    <button type="button" class="toolbar-chip" data-md-insert="quote">Pull Quote</button>
+                    <button type="button" class="toolbar-chip" data-md-insert="bold">Bold</button>
+                    <button type="button" class="toolbar-chip" data-md-insert="italic">Italic</button>
+                    <label class="toolbar-chip" for="inline-file-input" style="color: var(--mono-crimson); border-color: rgba(125,25,25,0.4);">
+                      + Upload Inline Image ↑
+                    </label>
+                    <input
+                      id="inline-file-input"
+                      type="file"
+                      accept="image/png,image/jpeg,image/webp,image/gif,image/svg+xml"
+                      class="sr-only"
+                    />
+                  </div>
+                  <textarea
+                    id="editor-content"
+                    class="editor-textarea"
+                    placeholder="Write your essay here. Use ## for section headings, > for pull quotes, and ![Caption](./assets/uploads/...) for inline plates."
+                  ></textarea>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+                  <p id="editor-status" class="editor-status-msg" aria-live="polite"></p>
+                  <div style="display: flex; gap: 10px;">
+                    <button id="editor-save-btn" type="submit" class="visit-website-btn">
+                      Publish / Save Essay →
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LIVE LITERARY PREVIEW -->
+              <div>
+                <p class="editor-label" style="margin-bottom: 6px;">LIVE READING ROOM PREVIEW</p>
+                <div id="editor-live-preview" class="editor-live-preview"></div>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <!-- TAG FILTER & JOURNAL COUNT -->
+        <div class="blog-controls-bar">
+          <div id="blog-tag-filters" class="blog-tag-filters" role="toolbar" aria-label="Filter essays by topic"></div>
+          <span id="blog-visible-count" class="blog-count-label">SHOWING 02 ESSAYS</span>
+        </div>
+
+        <!-- CURATED ESSAY INDEX CARDS -->
+        <section aria-label="Published Essays Index">
+          <div id="essay-index-grid" class="essay-index-grid"></div>
+        </section>
+
+        <!-- FULL LITERARY READING ROOM -->
+        <section id="essay-reading-room" class="reading-room-wrap" aria-live="polite">
+          <article id="essay-reader" class="reading-article"></article>
+        </section>
+      </div>
+    </main>
+
+    <!-- STICKY REVEAL-BEHIND DARK NIGHT FOOTER -->
+    <footer id="footer" class="site-footer" data-nav-dark="true">
+      <canvas id="footer-canvas" class="footer-canvas" aria-hidden="true"></canvas>
+      <div id="footer-branch" class="footer-branch branch-sway-right" aria-hidden="true"></div>
+
+      <div class="footer-top">
+        <div>
+          <p class="footer-motto">
+            Read Deeply.<br />
+            Write <em class="font-ivy-italic">Honestly.</em>
+          </p>
+          <a href="index.html#contact" class="footer-cta-pill">
+            GET IN TOUCH <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <ul class="footer-links">
+          <li class="footer-links__item">
+            <a href="https://linkedin.com/in/claire209/" target="_blank" rel="noopener noreferrer" class="link-run">LinkedIn</a>
+          </li>
+          <li class="footer-links__item">
+            <a href="https://github.com/lauyennhi" target="_blank" rel="noopener noreferrer" class="link-run">GitHub</a>
+          </li>
+          <li class="footer-links__item">
+            <a href="projects.html" class="link-run">Projects</a>
+          </li>
+          <li class="footer-links__item">
+            <button type="button" class="link-run" data-open-resume>Resumé</button>
+          </li>
+          <li class="footer-links__item">
+            <a href="mailto:alexander.launie@gmail.com" class="link-run">Email</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-wordmark-wrap">
+        <p id="footer-wordmark" class="footer-wordmark" data-fw-ready="false" aria-label="CLAIRE — LÃ UYỂN NHI">
+          <span id="footer-wordmark-top" class="footer-wordmark__top">CLAIRE</span>
+          <span id="footer-wordmark-bottom" class="footer-wordmark__bottom footer-wordmark__bottom--vn font-vn-display">LÃ UYỂN NHI</span>
+        </p>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-colophon-left">
+          <span>© 2026 CLAIRE · LÃ UYỂN NHI</span>
+          <button id="author-signin-trigger" type="button" class="author-colophon-link">
+            Author Sign-In
+          </button>
+        </div>
+        <button id="back-to-top-btn" type="button" class="link-run footer-top-btn">
+          BACK TO TOP ↑
+        </button>
+      </div>
+    </footer>
+
+    <!-- AUTHOR PASSCODE SIGN-IN MODAL -->
+    <div
+      id="author-auth-modal"
+      class="editorial-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="author-auth-heading"
+    >
+      <div class="editorial-modal__backdrop" data-close-modal="author-auth-modal"></div>
+      <div class="editorial-modal__dialog auth-modal-dialog">
+        <div class="editorial-modal__bar">
+          <span id="author-auth-heading" class="editorial-modal__eyebrow">
+            EX LIBRIS · OWNER AUTHOR STUDIO
+          </span>
+          <div class="editorial-modal__actions">
+            <button type="button" class="modal-btn" data-close-modal="author-auth-modal">CLOSE ✕</button>
+          </div>
+        </div>
+
+        <form id="author-auth-form" class="auth-passcode-form">
+          <p class="font-editorial" style="font-size: 1.2rem; line-height: 1.5; color: var(--mono-ink-soft);">
+            Enter Claire’s author passcode to unlock essay publishing and archival plate uploads.
+          </p>
+          <div class="editor-field" style="margin-bottom: 0.25rem;">
+            <label for="author-passcode-input" class="editor-label">Author Passcode</label>
+            <input
+              id="author-passcode-input"
+              type="password"
+              class="editor-input"
+              placeholder="Enter owner passcode"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+          <p id="author-auth-error" class="editor-status-msg" aria-live="polite"></p>
+          <button id="author-login-submit" type="submit" class="visit-website-btn" style="width: 100%;">
+            Unlock Author Studio →
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- BILINGUAL PRINTABLE & DOWNLOADABLE RESUMÉ MODAL -->
+    <div
+      id="resume-modal"
+      class="editorial-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="resume-modal-heading"
+    >
+      <div class="editorial-modal__backdrop" data-close-modal="resume-modal"></div>
+      <div class="editorial-modal__dialog">
+        <div class="editorial-modal__bar">
+          <span id="resume-modal-heading" class="editorial-modal__eyebrow">
+            CURRICULUM VITAE — CLAIRE (LÃ UYỂN NHI)
+          </span>
+          <div class="editorial-modal__actions" style="flex-wrap: wrap;">
+            <div class="resume-lang-group" role="group" aria-label="Select CV Language">
+              <button type="button" class="resume-lang-btn is-active" data-resume-lang="en">English</button>
+              <button type="button" class="resume-lang-btn" data-resume-lang="vi">Tiếng Việt</button>
+            </div>
+            <a
+              href="./assets/cv/Claire_La_Uyen_Nhi_CV_EN.pdf"
+              download="Claire_La_Uyen_Nhi_CV_EN.pdf"
+              class="modal-download-link"
+            >
+              EN PDF ↓
+            </a>
+            <a
+              href="./assets/cv/Claire_La_Uyen_Nhi_CV_VI.pdf"
+              download="Claire_La_Uyen_Nhi_CV_VI.pdf"
+              class="modal-download-link modal-download-link--secondary"
+            >
+              VI PDF ↓
+            </a>
+            <button id="print-resume-btn" type="button" class="modal-btn">
+              Print Current View
+            </button>
+            <button type="button" class="modal-btn" data-close-modal="resume-modal">CLOSE ✕</button>
+          </div>
+        </div>
+        <div id="resume-modal-content"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/blog-page.js"></script>
+  </body>
+</html>
